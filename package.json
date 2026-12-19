@@ -1,0 +1,20 @@
+{
+  "name": "suweiwei-notes",
+  "version": "2.0.0",
+  "private": true,
+  "description": "苏炜炜的个人技术与 ROS 2 学习归档站 — 零外链静态编辑风构建器",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs --serve"
+  },
+  "devDependencies": {
+    "highlight.js": "^11.11.1",
+    "katex": "^0.16.22",
+    "markdown-it": "^14.1.0",
+    "mermaid": "^11.6.0"
+  }
+}
